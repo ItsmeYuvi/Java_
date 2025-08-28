@@ -32,11 +32,27 @@ public class Student {
 		System.out.println("Student's name is " + Name + " and his/her age is " + age + " he/she is from the department " + Dpt_name + " and his/her roll no is " + roll_no + " he/she got a cgpa score of " + cgpa);
 	}
 	
-	public static void main(String args[]) {
-		Student std1 = new Student("yuvi", "cse AI", 291, 23);
-		Student std2 = new Student();
-		
-		std1.display_info();
-		std2.display_info();
+	public void payfee () {
+		System.out.println("The Student paid his tuition fee");
 	}
+	
+	public void payfee(int amt) {
+		System.out.println("Helloooo function overloading.");
+	}
+	
+	public void search (int roll) {
+		System.out.println("searching by roll no");
+	} 
+	
+	public void search (int roll, String name) {
+		System.out.println("searching by roll no and name");
+	} 
+	
+	public void search (int roll, String name, int fee) {
+		System.out.println("searching by roll no and name and fee");
+	} 
+	
+	public void search (int roll, String name, int fee, String x) {
+		System.out.println("searching by roll no and name and fee and class section");
+	} 
 }
